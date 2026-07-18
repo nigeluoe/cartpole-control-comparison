@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.env
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Generated outputs
+*.log
+*.tmp
